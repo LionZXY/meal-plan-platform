@@ -34,6 +34,13 @@
           "startDate": "2026-11-18",
           "endDate": "2026-11-22",
           "file": "plans/nikita-2026-11-18/plan.json"
+        },
+        {
+          "id": "nikita-2026-11-27",
+          "title": "Рацион с 27 ноября по 1 декабря",
+          "startDate": "2026-11-27",
+          "endDate": "2026-12-01",
+          "file": "plans/nikita-2026-11-27/plan.json"
         }
       ]
     },
@@ -61,6 +68,13 @@
           "startDate": "2026-11-18",
           "endDate": "2026-11-22",
           "file": "plans/nastya-2026-11-18/plan.json"
+        },
+        {
+          "id": "nastya-2026-11-27",
+          "title": "Рацион с 27 ноября по 1 декабря",
+          "startDate": "2026-11-27",
+          "endDate": "2026-12-01",
+          "file": "plans/nastya-2026-11-27/plan.json"
         }
       ]
     }

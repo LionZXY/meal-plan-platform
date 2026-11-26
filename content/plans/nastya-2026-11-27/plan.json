@@ -1,0 +1,1323 @@
+{
+  "schemaVersion": 1,
+  "id": "nastya-2026-11-27",
+  "personId": "nastya",
+  "title": "Рацион с 27 ноября по 1 декабря",
+  "description": "Настя · 1600 ккал в день. Рис, удон и готовая птица на обед и ужин, овсяные мюсли и цельнозерновая пшеница на завтрак.",
+  "portionNote": "Количество в карточке рассчитано на одного человека. В разделе приготовления указаны доли упаковок и количество штук. Крупы для завтрака взвешены сухими, рис и удон указаны в готовом виде. Для мюсли и орехов можно один раз подобрать мерную ложку.",
+  "nutritionNote": "Суточный ориентир составляет 100 г белка, 53 г жиров и 180 г углеводов. Калории взяты с этикеток. Для указанного на этикетке значения «менее» в расчёте использована половина указанного предела. Вес съедобной части одного яблока принят за 130 г.",
+  "hero": {
+    "src": "images/rice-for-two.jpg",
+    "alt": "Две порции бурого риса с курицей на гриле, эдамаме и йогуртом с зелёным перцем."
+  },
+  "facts": [
+    {
+      "value": "5",
+      "label": "дней"
+    },
+    {
+      "value": "4",
+      "label": "приёма пищи в день"
+    },
+    {
+      "value": "2–4 мин",
+      "label": "на две порции"
+    }
+  ],
+  "products": {
+    "muesli": {
+      "name": "Овсяно-пшеничные мюсли с изюмом",
+      "originalName": "Alpen No Added Sugar Muesli Breakfast Cereal",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 370.0,
+        "protein": 11.0,
+        "fat": 5.5,
+        "carbs": 65.0
+      },
+      "packageSize": "550 г",
+      "url": "https://www.waitrose.com/ecom/products/alpen-no-added-sugar-muesli-breakfast-cereal/068748-34869-34870"
+    },
+    "wheat": {
+      "name": "Цельнозерновые пшеничные брикеты",
+      "originalName": "Nestle Shredded Wheat Biscuits",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 357.0,
+        "protein": 12.3,
+        "fat": 2.2,
+        "carbs": 64.9
+      },
+      "packageSize": "16 штук по 22,5 г",
+      "url": "https://www.waitrose.com/ecom/products/nestle-shredded-wheat-biscuits/701388-99546-99547"
+    },
+    "brown": {
+      "name": "Цельнозерновой рис, готовый",
+      "originalName": "Waitrose Wholegrain Rice",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 152.0,
+        "protein": 2.9,
+        "fat": 1.1,
+        "carbs": 31.8
+      },
+      "packageSize": "250 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-wholegrain-rice/473833-695008-695009"
+    },
+    "basmati": {
+      "name": "Рис басмати, готовый",
+      "originalName": "Waitrose Basmati Rice",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 154.0,
+        "protein": 3.4,
+        "fat": 0.8,
+        "carbs": 32.7
+      },
+      "packageSize": "250 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-basmati-rice/567360-695064-695065"
+    },
+    "udon": {
+      "name": "Пшеничный удон, готовый вес",
+      "originalName": "Amoy Straight to Wok Udon Thick Noodles",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 127.0,
+        "protein": 4.9,
+        "fat": 0.1,
+        "carbs": 26.0
+      },
+      "packageSize": "2 пакетика по 150 г",
+      "url": "https://www.waitrose.com/ecom/products/amoy-straight-to-wok-udon-thick-noodles/947108-846861-846862"
+    },
+    "pitta": {
+      "name": "Цельнозерновая пита",
+      "originalName": "Waitrose 6 Wholemeal Pittas",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 231.0,
+        "protein": 9.9,
+        "fat": 1.1,
+        "carbs": 40.8
+      },
+      "packageSize": "6 штук примерно по 60 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-6-wholemeal-pittas/759158-769636-769637"
+    },
+    "rye": {
+      "name": "Ржаные хлебцы",
+      "originalName": "Ryvita Crispbread Dark Rye Crackers",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 349.0,
+        "protein": 10.6,
+        "fat": 0.9,
+        "carbs": 67.5
+      },
+      "packageSize": "250 г, один хлебец около 10,5 г",
+      "url": "https://www.waitrose.com/ecom/products/ryvita-crispbread-dark-rye-crackers/084178-42753-42754"
+    },
+    "skyr": {
+      "name": "Натуральный скир",
+      "originalName": "Arla Skyr Natural Icelandic Style Yogurt",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 60.0,
+        "protein": 10.0,
+        "fat": 0.1,
+        "carbs": 4.0
+      },
+      "packageSize": "1 кг",
+      "url": "https://www.waitrose.com/ecom/products/arla-skyr-natural-icelandic-style-yogurt/965681-847928-847929"
+    },
+    "skyr-small": {
+      "name": "Натуральный скир",
+      "originalName": "Arla Skyr Natural Icelandic Style Yogurt",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 60.0,
+        "protein": 10.0,
+        "fat": 0.1,
+        "carbs": 4.0
+      },
+      "packageSize": "450 г",
+      "url": "https://www.waitrose.com/ecom/products/arla-skyr-natural-icelandic-style-yogurt/836769-437896-437897"
+    },
+    "greek": {
+      "name": "Греческий йогурт 5%",
+      "originalName": "Fage Total 5% Fat Natural Greek Yogurt",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 93.0,
+        "protein": 9.0,
+        "fat": 5.0,
+        "carbs": 3.0
+      },
+      "packageSize": "450 г",
+      "url": "https://www.waitrose.com/ecom/products/fage-total-5-fat-natural-greek-yogurt/053227-26599-26600"
+    },
+    "cottage": {
+      "name": "Зернёный творог",
+      "originalName": "Essential Cottage Cheese Strength 1",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 102.0,
+        "protein": 10.3,
+        "fat": 5.4,
+        "carbs": 3.1
+      },
+      "packageSize": "300 г",
+      "url": "https://www.waitrose.com/ecom/products/essential-cottage-cheese-strength-1/016264-7790-7791"
+    },
+    "cheese": {
+      "name": "Порционный чеддер",
+      "originalName": "Cathedral City Mini Mature Cheddar Cheeses",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 416.0,
+        "protein": 25.4,
+        "fat": 34.9,
+        "carbs": 0.1
+      },
+      "packageSize": "6 сырков по 20 г",
+      "url": "https://www.waitrose.com/ecom/products/cathedral-city-mini-mature-cheddar-cheeses/040926-20218-20219"
+    },
+    "pud": {
+      "name": "Шоколадный пудинг со вкусом фундука",
+      "originalName": "GetPro Chocolate Hazelnut High Protein Pudding Yogurt Single",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 76,
+        "protein": 10.0,
+        "fat": 0.9,
+        "carbs": 6.3
+      },
+      "packageSize": "180 г",
+      "url": "https://www.waitrose.com/ecom/products/getpro-chocolate-hazelnut-high-protein-pudding-yogurt-single/864562-811053-811054"
+    },
+    "grill": {
+      "name": "Готовая курица на гриле, кусочками",
+      "originalName": "Waitrose Cooked Flamegrilled Chicken Pieces",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 138.0,
+        "protein": 27.7,
+        "fat": 2.7,
+        "carbs": 0.6
+      },
+      "packageSize": "160 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-cooked-flamegrilled-chicken-pieces/959235-851149-851150"
+    },
+    "slice": {
+      "name": "Готовая куриная грудка, ломтиками",
+      "originalName": "Waitrose Cooked Chicken Breast Slices",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 135.0,
+        "protein": 27.1,
+        "fat": 2.6,
+        "carbs": 0.9
+      },
+      "packageSize": "200 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-cooked-chicken-breast-slices/087720-44852-44853"
+    },
+    "pieces": {
+      "name": "Готовая куриная грудка, кусочками",
+      "originalName": "Essential Cooked Chicken Breast Pieces",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 122.0,
+        "protein": 22.3,
+        "fat": 2.2,
+        "carbs": 3.3
+      },
+      "packageSize": "240 г",
+      "url": "https://www.waitrose.com/ecom/products/essential-cooked-chicken-breast-pieces/510485-827196-827197"
+    },
+    "tikka": {
+      "name": "Готовая курица тикка",
+      "originalName": "Waitrose Cooked British Tikka Chicken Pieces",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 139.0,
+        "protein": 25.6,
+        "fat": 3.3,
+        "carbs": 1.7
+      },
+      "packageSize": "160 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-cooked-british-tikka-chicken-pieces/986658-851155-851156"
+    },
+    "turkey": {
+      "name": "Запечённая индейка, ломтиками",
+      "originalName": "Waitrose Roast Turkey Breast 6 Slices",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 109.0,
+        "protein": 25.2,
+        "fat": 0.8,
+        "carbs": 0.0
+      },
+      "packageSize": "6 ломтиков, 130 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-roast-turkey-breast-6-slices/960140-1-2"
+    },
+    "guac": {
+      "name": "Готовое гуакамоле",
+      "originalName": "Waitrose Guacamole Dip",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 172.0,
+        "protein": 1.1,
+        "fat": 16.0,
+        "carbs": 4.3
+      },
+      "packageSize": "170 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-guacamole-dip/737731-202407-202408"
+    },
+    "tom": {
+      "name": "Помидоры черри",
+      "originalName": "Essential Cherry Tomatoes",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 26.0,
+        "protein": 1.1,
+        "fat": 0.5,
+        "carbs": 3.6
+      },
+      "packageSize": "400 г",
+      "url": "https://www.waitrose.com/ecom/products/essential-cherry-tomatoes/086533-44216-44217"
+    },
+    "blue": {
+      "name": "Голубика",
+      "originalName": "Essential Blueberries",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 45.0,
+        "protein": 0.9,
+        "fat": 0.25,
+        "carbs": 9.1
+      },
+      "packageSize": "150 г",
+      "url": "https://www.waitrose.com/ecom/products/essential-blueberries/088036-45014-45015"
+    },
+    "beet": {
+      "name": "Готовая очищенная свёкла",
+      "originalName": "G's Cooked Beetroot",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 44.0,
+        "protein": 1.8,
+        "fat": 0.1,
+        "carbs": 10.3
+      },
+      "packageSize": "300 г",
+      "url": "https://www.waitrose.com/ecom/products/gs-cooked-beetroot/566149-80208-80209"
+    },
+    "apple": {
+      "name": "Яблоко Gala, съедобная часть",
+      "originalName": "Waitrose Royal Gala Apples",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 55.0,
+        "protein": 0.25,
+        "fat": 0.25,
+        "carbs": 11.8
+      },
+      "packageSize": "6 штук, в расчёте 130 г на яблоко",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-royal-gala-apples/088628-45509-45510"
+    },
+    "edam": {
+      "name": "Очищенные готовые бобы эдамаме",
+      "originalName": "Waitrose Edamame Beans",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 135.0,
+        "protein": 12.1,
+        "fat": 6.9,
+        "carbs": 3.6
+      },
+      "packageSize": "160 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-edamame-beans/945846-1-2"
+    },
+    "carrot": {
+      "name": "Готовые морковные палочки",
+      "originalName": "Waitrose Carrot Batons",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 44.0,
+        "protein": 0.5,
+        "fat": 0.25,
+        "carbs": 7.7
+      },
+      "packageSize": "400 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-carrot-batons/061131-30914-30915"
+    },
+    "mand": {
+      "name": "Мандарины в соке, вместе с соком",
+      "originalName": "Nature's Finest Mandarin in Juice Snack Pack",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 64.0,
+        "protein": 0.25,
+        "fat": 0.25,
+        "carbs": 14.4
+      },
+      "packageSize": "4 стаканчика по 113 г",
+      "url": "https://www.waitrose.com/ecom/products/natures-finest-mandarin-in-juice-snack-pack/860197-824213-824214"
+    },
+    "beans": {
+      "name": "Смесь четырёх видов бобовых, без жидкости",
+      "originalName": "Duchy Organic Four Bean Salad in Water",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 89.0,
+        "protein": 6.1,
+        "fat": 0.8,
+        "carbs": 9.1
+      },
+      "packageSize": "410 г, около 252 г после слива",
+      "url": "https://www.waitrose.com/ecom/products/duchy-organic-four-bean-salad-in-water/560062-747674-747675"
+    },
+    "soup": {
+      "name": "Готовый суп с курицей и овощами",
+      "originalName": "Heinz Big Soup Chicken & Vegetable",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 50.0,
+        "protein": 3.1,
+        "fat": 0.7,
+        "carbs": 7.4
+      },
+      "packageSize": "400 г",
+      "url": "https://www.waitrose.com/ecom/products/heinz-big-soup-chicken-vegetable/504142-727123-727124"
+    },
+    "corn": {
+      "name": "Сладкая кукуруза, без жидкости",
+      "originalName": "Essential Sweetcorn",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 81.0,
+        "protein": 2.8,
+        "fat": 1.9,
+        "carbs": 11.6
+      },
+      "packageSize": "326 г, 260 г после слива",
+      "url": "https://www.waitrose.com/ecom/products/essential-sweetcorn/019830-9660-9661"
+    },
+    "pep": {
+      "name": "Печёный сладкий перец, без рассола",
+      "originalName": "Peppadew Roasted Red Peppers",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 21.0,
+        "protein": 0.8,
+        "fat": 0.0,
+        "carbs": 3.9
+      },
+      "packageSize": "465 г, 350 г после слива",
+      "url": "https://www.waitrose.com/ecom/products/peppadew-roasted-red-peppers/581888-420247-420248"
+    },
+    "pb": {
+      "name": "Арахисовая паста, 100% арахис",
+      "originalName": "Waitrose 100% Peanuts Smooth Peanut Butter",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 618.0,
+        "protein": 29.0,
+        "fat": 49.4,
+        "carbs": 11.0
+      },
+      "packageSize": "340 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-100-peanuts-smooth-peanut-butter/966737-847323-847324"
+    },
+    "nuts": {
+      "name": "Грецкие орехи кусочками",
+      "originalName": "Waitrose Walnut Pieces",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 667.0,
+        "protein": 18.2,
+        "fat": 60.0,
+        "carbs": 11.4
+      },
+      "packageSize": "200 г",
+      "url": "https://www.waitrose.com/ecom/products/waitrose-walnut-pieces/006821-3067-3068"
+    },
+    "red": {
+      "name": "Красный соус Tabasco",
+      "originalName": "Tabasco Pepper Sauce",
+      "unit": "ml",
+      "nutritionPer100": {
+        "kcal": 16.0,
+        "protein": 1.0,
+        "fat": 0.7,
+        "carbs": 1.6
+      },
+      "packageSize": "57 мл",
+      "url": "https://www.waitrose.com/ecom/products/tabasco-pepper-sauce/034686-17469-17470"
+    },
+    "green": {
+      "name": "Мягкий зелёный соус Tabasco",
+      "originalName": "Tabasco Mild Green Pepper Sauce",
+      "unit": "ml",
+      "nutritionPer100": {
+        "kcal": 11.0,
+        "protein": 0.6,
+        "fat": 0.05,
+        "carbs": 1.8
+      },
+      "packageSize": "57 мл",
+      "url": "https://www.waitrose.com/ecom/products/tabasco-mild-green-pepper-sauce/686472-97511-97512"
+    },
+    "ketchup": {
+      "name": "Томатный кетчуп Heinz Zero",
+      "originalName": "Heinz Tomato Ketchup Zero",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 40.0,
+        "protein": 1.6,
+        "fat": 0.1,
+        "carbs": 5.9
+      },
+      "packageSize": "425 г",
+      "url": "https://www.waitrose.com/ecom/products/heinz-tomato-ketchup-zero/882955-663310-663311"
+    },
+    "salsa": {
+      "name": "Томатная сальса с кусочками овощей",
+      "originalName": "Old El Paso Chunky Salsa",
+      "unit": "g",
+      "nutritionPer100": {
+        "kcal": 37.0,
+        "protein": 1.3,
+        "fat": 0.5,
+        "carbs": 6.9
+      },
+      "packageSize": "238 г",
+      "url": "https://www.waitrose.com/ecom/products/old-el-paso-chunky-salsa/831992-703452-703453"
+    }
+  },
+  "days": [
+    {
+      "date": "2026-11-27",
+      "meals": [
+        {
+          "id": "breakfast",
+          "type": "Завтрак",
+          "title": "Овсяные мюсли со скиром, голубикой и арахисовой пастой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "muesli",
+              "amount": 55
+            },
+            {
+              "productId": "blue",
+              "amount": 75
+            },
+            {
+              "productId": "pb",
+              "amount": 15
+            },
+            {
+              "productId": "skyr-small",
+              "amount": 125
+            }
+          ],
+          "instructions": "2 мин на двоих. Насыпьте мюсли в две миски. Разложите йогурт по порциям. Промойте голубику и разделите пачку пополам. Добавьте арахисовую пасту. На вашу порцию приходится ½ упаковки голубики."
+        },
+        {
+          "id": "lunch",
+          "type": "Обед",
+          "title": "Бурый рис с курицей на гриле, эдамаме и зелёным Tabasco",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "brown",
+              "amount": 150
+            },
+            {
+              "productId": "grill",
+              "amount": 40
+            },
+            {
+              "productId": "edam",
+              "amount": 80
+            },
+            {
+              "productId": "greek",
+              "amount": 60
+            },
+            {
+              "productId": "green",
+              "amount": 2.5
+            }
+          ],
+          "instructions": "4 мин на двоих. Надорвите один пакет риса по метке. Грейте 2 минуты при 800–900 Вт, затем дайте постоять минуту. Пока рис греется, разложите готовую курицу и очищенные эдамаме. Смешайте йогурт с зелёным Tabasco. Разделите горячий рис между тарелками. Никите положите две пятых пакета, Насте три пятых. На вашу порцию приходится ⅗ пакета бурого риса, ¼ упаковки курицы на гриле, ½ упаковки эдамаме и ½ ч. л. зелёного Tabasco.",
+          "image": {
+            "src": "images/rice-for-two.jpg",
+            "alt": "Две тарелки с рисом, кусочками курицы, эдамаме и йогуртовой заправкой."
+          }
+        },
+        {
+          "id": "snack",
+          "type": "Полдник",
+          "title": "Творог с мандарином, грецкими орехами и ржаными хлебцами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "cottage",
+              "amount": 150
+            },
+            {
+              "productId": "mand",
+              "amount": 113
+            },
+            {
+              "productId": "nuts",
+              "amount": 20
+            },
+            {
+              "productId": "rye",
+              "amount": 21
+            }
+          ],
+          "instructions": "2 мин на двоих. Размешайте творог и разложите в две миски. Добавьте каждому мандарины вместе с соком. Посыпьте орехами. Подайте с ржаными хлебцами. На вашу порцию приходится 1 стаканчик мандаринов с соком и 2 хлебца Ryvita."
+        },
+        {
+          "id": "dinner",
+          "type": "Ужин",
+          "title": "Тёплая пита с индейкой, гуакамоле и черри",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "pitta",
+              "amount": 60
+            },
+            {
+              "productId": "turkey",
+              "amount": 65
+            },
+            {
+              "productId": "guac",
+              "amount": 42.5
+            },
+            {
+              "productId": "tom",
+              "amount": 100
+            },
+            {
+              "productId": "ketchup",
+              "amount": 15
+            }
+          ],
+          "instructions": "4 мин на двоих. Подогрейте питы в тостере 1–2 минуты. Тем временем промойте черри и разложите ломтики индейки. Раскройте тёплые питы, смажьте гуакамоле и наполните индейкой. Оставшиеся ломтики подайте рядом с черри и кетчупом. На вашу порцию приходится 1 пита, 3 ломтика индейки, ¼ баночки гуакамоле, ¼ упаковки черри и около 1 ст. л. кетчупа."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "meals": [
+        {
+          "id": "breakfast",
+          "type": "Завтрак",
+          "title": "Пшеничные брикеты с греческим йогуртом, яблоком и арахисовой пастой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "wheat",
+              "amount": 45
+            },
+            {
+              "productId": "greek",
+              "amount": 175
+            },
+            {
+              "productId": "apple",
+              "amount": 65
+            },
+            {
+              "productId": "pb",
+              "amount": 10
+            }
+          ],
+          "instructions": "2 мин на двоих. Раскрошите брикеты в две миски. Разложите йогурт по порциям. Промойте яблоко. Его можно съесть вприкуску. Добавьте арахисовую пасту. На вашу порцию приходится 2 брикета Shredded Wheat и ½ яблока."
+        },
+        {
+          "id": "lunch",
+          "type": "Обед",
+          "title": "Удон с курицей в остром арахисовом соусе",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "udon",
+              "amount": 150
+            },
+            {
+              "productId": "pieces",
+              "amount": 60
+            },
+            {
+              "productId": "carrot",
+              "amount": 100
+            },
+            {
+              "productId": "pb",
+              "amount": 10
+            },
+            {
+              "productId": "red",
+              "amount": 2.5
+            }
+          ],
+          "instructions": "4 мин на двоих. Разложите по пакетику удона в две миски. Добавьте по десертной ложке воды и накройте. Прогрейте каждую миску отдельно 1 минуту при 850 Вт, как указано на пачке. Пока греется лапша, разведите пасту ложкой тёплой воды до густоты соуса. Добавьте красный Tabasco по вкусу. Разделите лапшу вилкой, добавьте готовую курицу и заправку. Подайте готовые морковные палочки рядом. На вашу порцию приходится 1 внутренний пакет удона, ¼ упаковки курицы кусочками, ¼ упаковки морковных палочек и ½ ч. л. красного Tabasco."
+        },
+        {
+          "id": "snack",
+          "type": "Полдник",
+          "title": "Шоколадный пудинг с мандарином и грецкими орехами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "pud",
+              "amount": 180
+            },
+            {
+              "productId": "mand",
+              "amount": 113
+            },
+            {
+              "productId": "nuts",
+              "amount": 25
+            }
+          ],
+          "instructions": "2 мин на двоих. Откройте по стаканчику шоколадного пудинга каждому. Добавьте каждому мандарины вместе с соком. Посыпьте орехами. На вашу порцию приходится 1 стаканчик пудинга и 1 стаканчик мандаринов с соком."
+        },
+        {
+          "id": "dinner",
+          "type": "Ужин",
+          "title": "Куриный суп с овощами и питой с чеддером",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "soup",
+              "amount": 200
+            },
+            {
+              "productId": "pitta",
+              "amount": 60
+            },
+            {
+              "productId": "slice",
+              "amount": 50
+            },
+            {
+              "productId": "cheese",
+              "amount": 20
+            },
+            {
+              "productId": "carrot",
+              "amount": 100
+            }
+          ],
+          "instructions": "4 мин на двоих. Перелейте банку супа в миску и накройте. Грейте 2 минуты при 850 Вт, перемешайте и грейте ещё минуту до горячего состояния. В это время подсушите питу 1–2 минуты в тостере. Подайте горячий суп с питой, готовой грудкой, чеддером и сырыми морковными палочками. На вашу порцию приходится ½ банки супа, 1 пита, ¼ упаковки куриной нарезки, 1 сырок чеддера и ¼ упаковки морковных палочек."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "meals": [
+        {
+          "id": "breakfast",
+          "type": "Завтрак",
+          "title": "Мюсли с греческим йогуртом, мандарином и арахисовой пастой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "muesli",
+              "amount": 45
+            },
+            {
+              "productId": "greek",
+              "amount": 175
+            },
+            {
+              "productId": "mand",
+              "amount": 113
+            },
+            {
+              "productId": "pb",
+              "amount": 10
+            }
+          ],
+          "instructions": "2 мин на двоих. Насыпьте мюсли в две миски. Разложите йогурт по порциям. Добавьте каждому по стаканчику мандаринов с соком. Добавьте арахисовую пасту. На вашу порцию приходится 1 стаканчик мандаринов с соком."
+        },
+        {
+          "id": "lunch",
+          "type": "Обед",
+          "title": "Курица тикка с басмати и йогуртом",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "basmati",
+              "amount": 150
+            },
+            {
+              "productId": "tikka",
+              "amount": 80
+            },
+            {
+              "productId": "greek",
+              "amount": 45
+            },
+            {
+              "productId": "tom",
+              "amount": 100
+            },
+            {
+              "productId": "green",
+              "amount": 2.5
+            }
+          ],
+          "instructions": "4 мин на двоих. Надорвите один пакет риса по метке. Грейте 2 минуты при 800–900 Вт, затем дайте постоять минуту. Пока рис греется, промойте черри и разложите с готовой курицей тикка. Смешайте йогурт с зелёным Tabasco. Разделите горячий рис между тарелками. Никите положите две пятых пакета, Насте три пятых. На вашу порцию приходится ⅗ пакета басмати, ½ упаковки курицы тикка, ¼ упаковки черри и ½ ч. л. зелёного Tabasco."
+        },
+        {
+          "id": "snack",
+          "type": "Полдник",
+          "title": "Творог с яблоком, грецкими орехами и хлебцами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "cottage",
+              "amount": 150
+            },
+            {
+              "productId": "apple",
+              "amount": 130
+            },
+            {
+              "productId": "nuts",
+              "amount": 10
+            },
+            {
+              "productId": "rye",
+              "amount": 21
+            }
+          ],
+          "instructions": "2 мин на двоих. Размешайте творог и разложите в две миски. Промойте яблоко и подайте рядом. Посыпьте орехами. Подайте с ржаными хлебцами. На вашу порцию приходится 1 яблоко и 2 хлебца Ryvita."
+        },
+        {
+          "id": "dinner",
+          "type": "Ужин",
+          "title": "Салат из четырёх бобовых с курицей и свёклой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "beans",
+              "amount": 126
+            },
+            {
+              "productId": "slice",
+              "amount": 50
+            },
+            {
+              "productId": "beet",
+              "amount": 150
+            },
+            {
+              "productId": "guac",
+              "amount": 63.75
+            },
+            {
+              "productId": "salsa",
+              "amount": 15
+            }
+          ],
+          "instructions": "3 мин на двоих. Слейте жидкость из банки бобовых. Разделите бобовые и упаковку готовой очищенной свёклы поровну. Разломите свёклу вилкой прямо в тарелках. Добавьте готовую курицу, гуакамоле и сальсу. На вашу порцию приходится ½ банки бобовых, ¼ упаковки куриной нарезки, ½ упаковки готовой свёклы, ⅜ баночки гуакамоле и около 1 ст. л. сальсы."
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "meals": [
+        {
+          "id": "breakfast",
+          "type": "Завтрак",
+          "title": "Пшеничные брикеты со скиром, мандарином и арахисовой пастой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "wheat",
+              "amount": 45
+            },
+            {
+              "productId": "skyr",
+              "amount": 125
+            },
+            {
+              "productId": "mand",
+              "amount": 113
+            },
+            {
+              "productId": "pb",
+              "amount": 10
+            }
+          ],
+          "instructions": "2 мин на двоих. Раскрошите брикеты в две миски. Разложите йогурт по порциям. Добавьте каждому по стаканчику мандаринов с соком. Добавьте арахисовую пасту. На вашу порцию приходится 2 брикета Shredded Wheat и 1 стаканчик мандаринов с соком."
+        },
+        {
+          "id": "lunch",
+          "type": "Обед",
+          "title": "Бурый рис с индейкой, печёным перцем и сальсой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "brown",
+              "amount": 150
+            },
+            {
+              "productId": "turkey",
+              "amount": 65
+            },
+            {
+              "productId": "pep",
+              "amount": 75
+            },
+            {
+              "productId": "guac",
+              "amount": 85
+            },
+            {
+              "productId": "salsa",
+              "amount": 30
+            }
+          ],
+          "instructions": "4 мин на двоих. Надорвите один пакет риса по метке. Грейте 2 минуты при 800–900 Вт, затем дайте постоять минуту. Пока рис греется, разложите индейку, гуакамоле и полоски перца без рассола. Добавьте сальсу. Разделите горячий рис между тарелками. Никите положите две пятых пакета, Насте три пятых. На вашу порцию приходится ⅗ пакета бурого риса, 3 ломтика индейки, ½ баночки гуакамоле и около 2 ст. л. сальсы."
+        },
+        {
+          "id": "snack",
+          "type": "Полдник",
+          "title": "Шоколадный пудинг с яблоком, орехами и хлебцами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "pud",
+              "amount": 180
+            },
+            {
+              "productId": "apple",
+              "amount": 65
+            },
+            {
+              "productId": "nuts",
+              "amount": 20
+            },
+            {
+              "productId": "rye",
+              "amount": 21
+            }
+          ],
+          "instructions": "2 мин на двоих. Откройте по стаканчику шоколадного пудинга каждому. Промойте яблоко и подайте рядом. Посыпьте орехами. Подайте с ржаными хлебцами. На вашу порцию приходится 1 стаканчик пудинга, ½ яблока и 2 хлебца Ryvita."
+        },
+        {
+          "id": "dinner",
+          "type": "Ужин",
+          "title": "Курица с кукурузой, чеддером и ржаными хлебцами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "corn",
+              "amount": 130
+            },
+            {
+              "productId": "rye",
+              "amount": 21
+            },
+            {
+              "productId": "grill",
+              "amount": 80
+            },
+            {
+              "productId": "cheese",
+              "amount": 20
+            },
+            {
+              "productId": "ketchup",
+              "amount": 15
+            }
+          ],
+          "instructions": "3 мин на двоих. Слейте жидкость из банки кукурузы и разделите зёрна поровну. Разложите готовую курицу и добавьте кетчуп. Поломайте сырки руками или подайте их целиком с ржаными хлебцами. На вашу порцию приходится ½ банки кукурузы, 2 хлебца Ryvita, ½ упаковки курицы на гриле, 1 сырок чеддера и около 1 ст. л. кетчупа."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "meals": [
+        {
+          "id": "breakfast",
+          "type": "Завтрак",
+          "title": "Овсяные мюсли со скиром, яблоком и орехами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "muesli",
+              "amount": 65
+            },
+            {
+              "productId": "skyr",
+              "amount": 200
+            },
+            {
+              "productId": "apple",
+              "amount": 130
+            },
+            {
+              "productId": "nuts",
+              "amount": 15
+            }
+          ],
+          "instructions": "2 мин на двоих. Насыпьте мюсли в две миски. Разложите йогурт по порциям. Промойте яблоко. Его можно съесть вприкуску. Посыпьте грецкими орехами. На вашу порцию приходится 1 яблоко."
+        },
+        {
+          "id": "lunch",
+          "type": "Обед",
+          "title": "Удон с курицей, печёным перцем и арахисовой заправкой",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "udon",
+              "amount": 150
+            },
+            {
+              "productId": "pieces",
+              "amount": 60
+            },
+            {
+              "productId": "pep",
+              "amount": 87.5
+            },
+            {
+              "productId": "pb",
+              "amount": 10
+            },
+            {
+              "productId": "red",
+              "amount": 2.5
+            }
+          ],
+          "instructions": "4 мин на двоих. Разложите по пакетику удона в две миски. Добавьте по десертной ложке воды и накройте. Прогрейте каждую миску отдельно 1 минуту при 850 Вт, как указано на пачке. Пока греется лапша, разведите пасту ложкой тёплой воды до густоты соуса. Добавьте красный Tabasco по вкусу. Разделите лапшу вилкой, добавьте готовую курицу и заправку. Добавьте готовый печёный перец без рассола. На вашу порцию приходится 1 внутренний пакет удона, ¼ упаковки курицы кусочками и ½ ч. л. красного Tabasco."
+        },
+        {
+          "id": "snack",
+          "type": "Полдник",
+          "title": "Зернёный творог с мандарином и грецкими орехами",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "cottage",
+              "amount": 100
+            },
+            {
+              "productId": "mand",
+              "amount": 113
+            },
+            {
+              "productId": "nuts",
+              "amount": 15
+            }
+          ],
+          "instructions": "2 мин на двоих. Размешайте творог и разложите в две миски. Добавьте каждому мандарины вместе с соком. Посыпьте орехами. На вашу порцию приходится 1 стаканчик мандаринов с соком."
+        },
+        {
+          "id": "dinner",
+          "type": "Ужин",
+          "title": "Салат с курицей тикка, бобовыми, свёклой и гуакамоле",
+          "sharedPrepNote": "Общее блюдо с Никитой",
+          "ingredients": [
+            {
+              "productId": "beans",
+              "amount": 126
+            },
+            {
+              "productId": "tikka",
+              "amount": 80
+            },
+            {
+              "productId": "beet",
+              "amount": 150
+            },
+            {
+              "productId": "guac",
+              "amount": 85
+            },
+            {
+              "productId": "salsa",
+              "amount": 30
+            }
+          ],
+          "instructions": "3 мин на двоих. Слейте жидкость из банки бобовых. Разделите бобовые и упаковку готовой очищенной свёклы поровну. Разломите свёклу вилкой прямо в тарелках. Добавьте готовую курицу, гуакамоле и сальсу. На вашу порцию приходится ½ банки бобовых, ½ упаковки курицы тикка, ½ упаковки готовой свёклы, ½ баночки гуакамоле и около 2 ст. л. сальсы."
+        }
+      ]
+    }
+  ],
+  "prep": {
+    "duration": "2–4 минуты на двоих",
+    "equipment": "Микроволновка, тостер, две миски, вилка и ложки.",
+    "note": "Для горячих блюд расчёт времени включает нагрев и выдержку по этикетке. Ориентир для удона и супа составляет 850 Вт.",
+    "steps": [
+      {
+        "time": "Сразу",
+        "title": "Поставьте гарнир греться",
+        "text": "Используйте один пакет риса на двоих или по внутреннему пакетику удона каждому."
+      },
+      {
+        "time": "Пока греется",
+        "title": "Разложите готовые продукты",
+        "text": "Считайте ломтики индейки, хлебцы, брикеты и сырки. Готовую птицу можно подать холодной к горячему гарниру."
+      },
+      {
+        "time": "Перед подачей",
+        "title": "Добавьте соус",
+        "text": "Для риса смешайте йогурт с зелёным Tabasco. Для удона разведите арахисовую пасту водой и добавьте красный Tabasco. Для салата используйте сальсу и гуакамоле."
+      }
+    ]
+  },
+  "storage": {
+    "rules": [
+      {
+        "title": "После доставки",
+        "text": "Сразу уберите охлаждённые продукты в холодильник при 0–5 °C. Сверьте даты use by с днём блюда. Если срок короче, переставьте блюдо на более ранний день."
+      },
+      {
+        "title": "На каждый день",
+        "text": "Открывайте готовую птицу, рис и бобовые перед едой. Грейте только сегодняшнюю порцию. Все запасы помещаются в холодильник или шкаф."
+      }
+    ],
+    "rows": [
+      {
+        "product": "Голубика и эдамаме",
+        "when": "27 ноября",
+        "note": "Используйте обе упаковки полностью в первый день. Голубику промойте перед подачей."
+      },
+      {
+        "product": "Пита",
+        "when": "27 и 28 ноября",
+        "note": "После первого ужина плотно закройте пакет. Второй ужин подайте в течение 24 часов после открытия."
+      },
+      {
+        "product": "Гуакамоле",
+        "when": "27, 29, 30 ноября и 1 декабря",
+        "note": "27-го останется четверть первой баночки. Сразу закройте её и используйте 29-го до того же времени. Дальше берите открытое гуакамоле первым. Срок открытой баночки 48 часов."
+      },
+      {
+        "product": "Готовая куриная грудка ломтиками",
+        "when": "Вечером 28 и 29 ноября",
+        "note": "Отложите остаток от субботнего ужина в холодильник. Начните с него в воскресенье и уложитесь в 24 часа после открытия. Для недостающей порции откройте свежую пачку."
+      },
+      {
+        "product": "Курица тикка и курица на гриле",
+        "when": "Открывайте в день блюда",
+        "note": "Открытые пачки храните до 24 часов. Для обеда 29 ноября и ужина 1 декабря берите отдельные пачки тикки. Индейку открывайте в дни подачи."
+      },
+      {
+        "product": "Морковные палочки и черри",
+        "when": "28 ноября и 27–29 ноября",
+        "note": "Пачка готовой моркови уходит за обед и ужин 28-го. Половину черри оставьте в холодильнике до обеда 29-го."
+      },
+      {
+        "product": "Творог, скир и йогурт",
+        "when": "По мере надобности",
+        "note": "Открытый творог и скир храните до 3 дней. Открытый FAGE храните до 5 дней. Начинайте с открытой банки. Дата на этикетке имеет приоритет."
+      },
+      {
+        "product": "Гарниры и консервы",
+        "when": "В день подачи",
+        "note": "Обе порции съедают весь пакет риса, обе порции удона, банку супа, бобовых или кукурузы. Закрытые упаковки держите в шкафу согласно этикетке."
+      },
+      {
+        "product": "Печёный перец и соусы",
+        "when": "После открытия",
+        "note": "Храните перец в холодильнике под рассолом до 10 дней. Кетчуп и сальсу также уберите в холодильник. Сальса хранится до 14 дней."
+      }
+    ],
+    "note": "При более коротком сроке на конкретной упаковке следуйте этикетке.",
+    "url": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely"
+  },
+  "shopping": {
+    "note": "Это один список на двоих для всех пяти дней. Он одинаков в обоих рационах. Количество относится к целым упаковкам.",
+    "groups": [
+      {
+        "name": "Крупы, пита, лапша и хлебцы",
+        "items": [
+          {
+            "productId": "muesli",
+            "quantity": 1
+          },
+          {
+            "productId": "wheat",
+            "quantity": 1
+          },
+          {
+            "productId": "brown",
+            "quantity": 2
+          },
+          {
+            "productId": "basmati",
+            "quantity": 1
+          },
+          {
+            "productId": "udon",
+            "quantity": 2
+          },
+          {
+            "productId": "pitta",
+            "quantity": 1
+          },
+          {
+            "productId": "rye",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "name": "Молочные продукты",
+        "items": [
+          {
+            "productId": "skyr",
+            "quantity": 1
+          },
+          {
+            "productId": "skyr-small",
+            "quantity": 1
+          },
+          {
+            "productId": "greek",
+            "quantity": 3
+          },
+          {
+            "productId": "cottage",
+            "quantity": 4
+          },
+          {
+            "productId": "cheese",
+            "quantity": 1
+          },
+          {
+            "productId": "pud",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "name": "Готовая курица и индейка",
+        "items": [
+          {
+            "productId": "grill",
+            "quantity": 3
+          },
+          {
+            "productId": "slice",
+            "quantity": 3
+          },
+          {
+            "productId": "pieces",
+            "quantity": 2
+          },
+          {
+            "productId": "tikka",
+            "quantity": 4
+          },
+          {
+            "productId": "turkey",
+            "quantity": 4
+          }
+        ]
+      },
+      {
+        "name": "Свежие овощи, фрукты и гуакамоле",
+        "items": [
+          {
+            "productId": "guac",
+            "quantity": 3
+          },
+          {
+            "productId": "tom",
+            "quantity": 1
+          },
+          {
+            "productId": "blue",
+            "quantity": 1
+          },
+          {
+            "productId": "beet",
+            "quantity": 2
+          },
+          {
+            "productId": "apple",
+            "quantity": 1
+          },
+          {
+            "productId": "edam",
+            "quantity": 1
+          },
+          {
+            "productId": "carrot",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "name": "Консервы и фруктовые стаканчики",
+        "items": [
+          {
+            "productId": "mand",
+            "quantity": 3
+          },
+          {
+            "productId": "beans",
+            "quantity": 2
+          },
+          {
+            "productId": "soup",
+            "quantity": 1
+          },
+          {
+            "productId": "corn",
+            "quantity": 1
+          },
+          {
+            "productId": "pep",
+            "quantity": 1
+          }
+        ]
+      },
+      {
+        "name": "Орехи и соусы",
+        "items": [
+          {
+            "productId": "pb",
+            "quantity": 1
+          },
+          {
+            "productId": "nuts",
+            "quantity": 2
+          },
+          {
+            "productId": "red",
+            "quantity": 1
+          },
+          {
+            "productId": "green",
+            "quantity": 1
+          },
+          {
+            "productId": "ketchup",
+            "quantity": 1
+          },
+          {
+            "productId": "salsa",
+            "quantity": 1
+          }
+        ]
+      }
+    ]
+  },
+  "sourceNote": "Расчёт основан на карточках конкретных товаров Waitrose от 26 ноября 2026 года. Половина чайной ложки зелёного Tabasco даёт около 0,3 ккал, красного около 0,4 ккал. Heinz Zero даёт 6 ккал на 15 г. Добавлять масло при готовке не требуется."
+}
