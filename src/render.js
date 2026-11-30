@@ -1,5 +1,54 @@
 import {NUTRIENTS, calculateMeal, calculateDay, resolveResource} from './model.js';
 
+const portionFormat = locale => new Intl.NumberFormat(locale, {maximumFractionDigits: 2});
+const portionUnit = product => product.unit === 'ml' ? 'мл' : 'г';
+const ingredientId = (date, mealId, index) => `ingredient-${date}-${mealId}-${index}`;
+const productKey = product => JSON.stringify([product.originalName.trim(), product.unit]);
+
+function mealAmounts(meal, products) {
+  const amounts = new Map();
+  for (const {productId, amount} of meal.ingredients) {
+    const key = productKey(products[productId]);
+    // A repeated product has no unambiguous one-to-one comparison.
+    amounts.set(key, amounts.has(key) ? null : amount);
+  }
+  return amounts;
+}
+
+function matchingMeal(meal, dayMeals, otherMeals) {
+  const sameDish = candidate => candidate.title === meal.title && candidate.type === meal.type;
+  const matches = otherMeals.filter(sameDish);
+  return matches.find(candidate => candidate.id === meal.id)
+    ?? (matches.length === 1 && dayMeals.filter(sameDish).length === 1 ? matches[0] : null);
+}
+
+export function appendOtherPortions(document, plan, other, locale) {
+  const number = portionFormat(locale);
+  const otherDays = new Map(other.plan.days.map(day => [day.date, day.meals]));
+  for (const day of plan.days) {
+    const otherMeals = otherDays.get(day.date);
+    if (!otherMeals) continue;
+    for (const meal of day.meals) {
+      const sharedMeal = matchingMeal(meal, day.meals, otherMeals);
+      if (!sharedMeal) continue;
+      const ownAmounts = mealAmounts(meal, plan.products);
+      const otherAmounts = mealAmounts(sharedMeal, other.plan.products);
+      for (const [index, item] of meal.ingredients.entries()) {
+        const product = plan.products[item.productId];
+        const key = productKey(product);
+        const amount = otherAmounts.get(key);
+        if (amount == null || ownAmounts.get(key) == null) continue;
+        const formatted = number.format(amount);
+        if (formatted === number.format(item.amount)) continue;
+        const portion = document.createElement('span');
+        portion.className = 'ingredient-other-portion';
+        portion.textContent = `${other.name} · ${formatted}\u00a0${portionUnit(product)}`;
+        document.getElementById(`${ingredientId(day.date, meal.id, index)}-amounts`)?.append(portion);
+      }
+    }
+  }
+}
+
 export function renderPlan(document, plan, person, planUrl, locale, today) {
   const h=(tag,attrs={},...children)=>{
     const node=document.createElement(tag);
@@ -7,7 +56,7 @@ export function renderPlan(document, plan, person, planUrl, locale, today) {
     children.flat(Infinity).forEach(child=>{if(child!==null&&child!==undefined)node.append(typeof child==='object'?child:document.createTextNode(String(child)));});
     return node;
   };
-  const number=value=>new Intl.NumberFormat(locale,{maximumFractionDigits:2}).format(value);
+  const number=portionFormat(locale);
   const fullDate=date=>new Intl.DateTimeFormat(locale,{dateStyle:'full',timeZone:'UTC'}).format(new Date(`${date}T12:00:00Z`));
   const shortDate=date=>new Intl.DateTimeFormat(locale,{weekday:'short',timeZone:'UTC'}).format(new Date(`${date}T12:00:00Z`));
   const title=(name,kicker)=>h('div',{class:'section-heading'},h('div',{},h('p',{class:'eyebrow'},kicker),h('h2',{},name)));
@@ -17,10 +66,23 @@ export function renderPlan(document, plan, person, planUrl, locale, today) {
     const product=plan.products[key];
     return h('div',{class:'ingredient-name'},h('span',{},label??product.name),h('button',{class:'ingredient-info',type:'button','aria-expanded':'false','aria-controls':controlId,'aria-label':`Название на английском: ${label??product.name}`,title:'Название на английском'},h('span',{'aria-hidden':'true'},'ⓘ')),h('span',{class:'ingredient-original',id:controlId,hidden:true},h('span',{class:'ingredient-original-label'},'Оригинальное название'),h('span',{lang:'en'},product.originalName)));
   };
+  const ingredientRow = (item, date, mealId, index) => {
+    const id = ingredientId(date, mealId, index);
+    const unit = portionUnit(plan.products[item.productId]);
+    return h('li', {}, original(item.productId, id),
+      h('div', {class: 'ingredient-amounts', id: `${id}-amounts`},
+        h('strong', {}, number.format(item.amount), ' ', h('span', {}, unit))));
+  };
   const mealCard=(meal,day,index)=>{
     const nutrition=calculateMeal(meal,plan.products);
     const sharedNote=meal.sharedPrepNote?h('p',{class:'meal-shared-note'},h('strong',{},meal.sharedPrepNote),h('span',{},'Готовьте вместе, порции по каждому рациону.')):null;
-    return h('article',{class:'meal-card'},photo(meal.image),h('div',{class:'meal-top'},h('span',{class:'meal-kind'},h('span',{class:'meal-number'},String(index+1).padStart(2,'0')),meal.type),h('span',{class:'meal-energy'},'≈ ',Math.round(nutrition.kcal),' ',h('span',{},'ккал'))),h('h3',{},meal.title),sharedNote,macros(nutrition),h('ul',{class:'ingredients'},meal.ingredients.map((item,i)=>h('li',{},original(item.productId,`ingredient-${day.date}-${meal.id}-${i}`),h('strong',{},number(item.amount),' ',h('span',{},plan.products[item.productId].unit==='ml'?'мл':'г'))))),h('details',{class:'recipe'},h('summary',{},'Приготовление',h('span',{class:'plus','aria-hidden':'true'},'+')),h('p',{},meal.instructions)));
+    return h('article',{class:'meal-card'},photo(meal.image),
+      h('div',{class:'meal-top'},
+        h('span',{class:'meal-kind'},h('span',{class:'meal-number'},String(index+1).padStart(2,'0')),meal.type),
+        h('span',{class:'meal-energy'},'≈ ',Math.round(nutrition.kcal),' ',h('span',{},'ккал'))),
+      h('h3',{},meal.title), sharedNote, macros(nutrition),
+      h('ul',{class:'ingredients'},meal.ingredients.map((item,i)=>ingredientRow(item,day.date,meal.id,i))),
+      h('details',{class:'recipe'},h('summary',{},'Приготовление',h('span',{class:'plus','aria-hidden':'true'},'+')),h('p',{},meal.instructions)));
   };
   const days=[...plan.days].sort((a,b)=>a.date.localeCompare(b.date));
   const values=days.map(day=>calculateDay(day,plan.products));

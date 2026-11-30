@@ -35,6 +35,58 @@ test('ingredient icons disclose literal original names and close with Escape',as
   button.dispatchEvent(new dom.window.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
   assert.equal(button.getAttribute('aria-expanded'),'false');
 });
+test('shared meals show the other person’s different, comparable portions', async () => {
+  const {app, document, data} = await setup();
+  const nikita = data['content/plans/nikita/plan.json'];
+  const nastya = data['content/plans/nastya/plan.json'];
+  const lunch = nikita.days[1].meals[0];
+  const sharedLunch = nastya.days[1].meals[0];
+  sharedLunch.title = lunch.title;
+  sharedLunch.id = 'shared-lunch';
+  nastya.products.breast = nastya.products.chicken;
+  sharedLunch.ingredients[0].productId = 'breast';
+  const sauce = {...nikita.products.rice, name: 'Соус', originalName: 'Test Sauce', unit: 'ml'};
+  nikita.products.sauce = sauce;
+  nastya.products.sauce = sauce;
+  lunch.ingredients.push({productId: 'sauce', amount: 2.5});
+  sharedLunch.ingredients.push({productId: 'sauce', amount: 1.5});
+  nikita.products.extra = {...sauce, name: 'Добавка', originalName: 'Test Extra'};
+  nastya.products.extra = {...nikita.products.extra, unit: 'g'};
+  lunch.ingredients.push({productId: 'extra', amount: 3});
+  sharedLunch.ingredients.push({productId: 'extra', amount: 4});
+
+  const portions = () => [...document.querySelectorAll('.day-panel.is-active .ingredient-amounts')];
+  const other = () => portions().map(row => row.querySelector('.ingredient-other-portion')?.textContent.replace(/\s+/g, ' '));
+
+  await app.start();
+  await tick();
+  assert.equal(portions()[0].querySelector('strong').textContent, '200 г');
+  assert.deepEqual(other(), ['Настя · 100 г', undefined, 'Настя · 1,5 мл', undefined]);
+  app.selectDay('2026-10-10');
+  assert.deepEqual(other(), [undefined, undefined]);
+
+  await app.selectPerson('nastya');
+  await tick();
+  assert.equal(portions()[0].querySelector('strong').textContent, '100 г');
+  assert.deepEqual(other(), ['Никита · 200 г', undefined, 'Никита · 2,5 мл', undefined]);
+});
+test('a slow or failed comparison leaves the selected menu usable', async () => {
+  let finishOther;
+  const {app, document} = await setup({fetch: async input => {
+    if (input.endsWith('catalog.json')) return {ok: true, json: async () => fixtureCatalog()};
+    if (input.includes('/nastya/')) return new Promise(resolve => { finishOther = resolve; });
+    return {ok: true, json: async () => fixturePlan()};
+  }});
+
+  await app.start();
+  assert.ok(finishOther);
+  assert.equal(document.querySelector('#plan-root').getAttribute('aria-busy'), 'false');
+  app.selectDay('2026-10-12');
+  finishOther({ok: false, status: 503});
+  await tick();
+  assert.equal(document.querySelector('.day-panel.is-active').dataset.date, '2026-10-12');
+  assert.equal(document.querySelector('#status').hidden, true);
+});
 test('changing JSON updates menus without app changes and cannot inject markup',async()=>{
   const {app,document,data}=await setup();
   data['content/plans/nikita/plan.json'].days[1].meals[0].title='<img src=x onerror=alert(1)> New meal';

@@ -1,16 +1,47 @@
 import {todayInZone,chooseDay,choosePlan,readPerson,savePerson,validateCatalog,validatePlan,resolveResource} from './model.js';
-import {renderPlan} from './render.js';
+import {renderPlan,appendOtherPortions} from './render.js';
 
 export function createApp({document,fetch,storage,now=()=>new Date(),catalogUrl}) {
   const byId=id=>document.getElementById(id);
   const root=byId('plan-root'),status=byId('status'),retry=byId('retry'),peopleSelect=byId('person-select'),planSelect=byId('plan-select');
   let catalog,person,entry,plan,sequence=0,disposed=false,retryAction,printState;
+  const pendingPlans=new Map();
   const listeners=[];
   const on=(node,name,fn)=>{node.addEventListener(name,fn);listeners.push(()=>node.removeEventListener(name,fn));};
   const today=()=>todayInZone(now(),catalog.timeZone);
   const state=(message,error=false)=>{status.textContent=message;status.hidden=!message;retry.hidden=!error;root.setAttribute('aria-busy',String(!!message&&!error));};
   const reset=()=>{root.replaceChildren();byId('plan-nav').hidden=true;byId('calendar-status').textContent='';byId('today').disabled=true;};
   const json=async url=>{const response=await fetch(url,{cache:'no-store'});if(!response.ok)throw Error(`HTTP ${response.status}`);return response.json();};
+  async function loadPlan(planEntry, owner) {
+    if (!pendingPlans.has(planEntry)) {
+      const url = resolveResource(planEntry.file, catalogUrl);
+      const loading = json(url).then(value => {
+        validatePlan(value, planEntry, owner.id);
+        return {url, value};
+      }).finally(() => pendingPlans.delete(planEntry));
+      pendingPlans.set(planEntry, loading);
+    }
+    return pendingPlans.get(planEntry);
+  }
+
+  async function showOtherPortions(request, activePerson, activePlan) {
+    const requests = catalog.people.filter(other => other.id !== activePerson.id).flatMap(other =>
+      other.plans.filter(otherEntry => activePlan.days.some(day =>
+        otherEntry.startDate <= day.date && day.date <= otherEntry.endDate
+      )).map(async otherEntry => {
+        const {value} = await loadPlan(otherEntry, other);
+        return {plan: value, name: other.name};
+      })
+    );
+    const results = await Promise.allSettled(requests);
+    if (request !== sequence || disposed) return;
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        appendOtherPortions(document, activePlan, result.value, catalog.locale);
+      }
+    }
+  }
+
   function selectDay(date,focus=false) {
     if(!plan||!plan.days.some(day=>day.date===date))return;
     root.querySelectorAll('.day-tab').forEach(tab=>{const selected=tab.dataset.date===date;tab.classList.toggle('is-active',selected);tab.setAttribute('aria-selected',String(selected));tab.tabIndex=selected?0:-1;if(selected&&focus)tab.focus();});
@@ -24,7 +55,7 @@ export function createApp({document,fetch,storage,now=()=>new Date(),catalogUrl}
     planSelect.value=entry.id;state('Загрузка рациона…');retryAction=()=>selectPlan(entry.id);
     const requestedEntry=entry,requestedPerson=person;
     try {
-      const url=resolveResource(requestedEntry.file,catalogUrl);const value=await json(url);validatePlan(value,requestedEntry,requestedPerson.id);
+      const {url,value}=await loadPlan(requestedEntry,requestedPerson);
       if(request!==sequence||disposed)return;
       plan=value;root.replaceChildren(...renderPlan(document,plan,person,url,catalog.locale,today()));
       state('');byId('today').disabled=false;byId('plan-nav').hidden=false;
@@ -32,6 +63,7 @@ export function createApp({document,fetch,storage,now=()=>new Date(),catalogUrl}
       document.title=`${person.name} — ${plan.title}`;
       const date=chooseDay(plan.days.map(day=>day.date),today());selectDay(date);
       if(date!==today())byId('calendar-status').textContent+=' · На сегодня меню нет, показан ближайший день';
+      void showOtherPortions(request, requestedPerson, value);
     } catch {
       if(request!==sequence||disposed)return;reset();state('Не удалось загрузить рацион. Проверьте подключение и попробуйте снова.',true);
     }
